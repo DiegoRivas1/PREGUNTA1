@@ -1,0 +1,44 @@
+body{
+    max-width: 100%;
+}
+header{
+    height: 600px;
+    background-color: aqua;
+}
+#idBanner{
+    background-color: #f2f2f2;
+    text-align: center;
+    height: 50%;
+    width: 100%;
+}
+/*
+Segunda parte cabecera 50%
+*/
+.headNav{
+    font-size: 30px;
+    background-color: black;
+
+}
+.headNav .navUl{
+    background-color: chartreuse;
+    display: flex;
+    height: 100px;
+}
+.headNav .navUl li{
+    background-color: blueviolet;
+    flex: 1;
+    list-style: none;
+}
+
+
+@media (max-width: 768px) {
+   
+  .navUl {
+    flex-direction: column;  /* vertical */
+    height: auto;  /* ajusta altura automáticamente */
+  }
+
+  .navUl li {
+    border-top: 1px solid #333;
+  }
+}
